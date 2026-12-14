@@ -1,18 +1,17 @@
 {
-    "id": 57436521,
-    "name": "SampleLevel1",
-    "author": "LevelUploader",
-    "creators": ["Creator1", "Creator2", "Creator3"],
-    "verifier": "Verifier",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
+    "id": 10565740,
+    "name": "Bloodbath",
+    "author": "Riot",
+    "creators": ["Riot", "Weoweoteo"],
+    "verifier": "Riot",
+    "verification": "https://www.youtube.com/watch?v=twTwqT-u56M",
     "percentToQualify": 56,
-    "password": "Not Copyable",
+    "password": "Free Copy",
     "records": [
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "PlayerOne",
+            "link": "https://www.youtube.com/watch?v=example",
             "percent": 100,
-            "hz": 360
+            "hz": 240
         }
     ]
-}
