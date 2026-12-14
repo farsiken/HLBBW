@@ -1,18 +1,11 @@
 {
-    "id": 10565740,
-    "name": "allegiance",
-    "author": "Nikroplays",
-    "creators": ["Nikroplays", "and more"],
-    "verifier": "Micail33",
-    "verification": "dont needed",
+    "id": 23836100,
+    "name": "Allegiance",
+    "author": "nikroplays",
+    "creators": ["nikroplays", "endlevel"],
+    "verifier": "nikroplays",
+    "verification": "https://www.youtube.com/watch?v=...",
     "percentToQualify": 56,
     "password": "Free Copy",
-    "records": [
-        {
-            "user": "PlayerOne",
-            "link": "https://www.youtube.com/watch?v=example",
-            "percent": 100,
-            "hz": 240
-        }
-    ]
+    "records": []
 }
