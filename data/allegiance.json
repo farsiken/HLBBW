@@ -1,0 +1,18 @@
+{
+    "id": 10565740,
+    "name": "allegiance",
+    "author": "Nikroplays",
+    "creators": ["Nikroplays", "and more"],
+    "verifier": "Micail33",
+    "verification": "dont needed",
+    "percentToQualify": 56,
+    "password": "Free Copy",
+    "records": [
+        {
+            "user": "PlayerOne",
+            "link": "https://www.youtube.com/watch?v=example",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
