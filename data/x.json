@@ -1,0 +1,19 @@
+{
+    "id": 47620786,
+    "name": "X",
+    "author": "Triaxis",
+    "creators": ["Triaxis"],
+    "verifier": "Micail33",
+    "verification": "https://www.youtube.com/watch?v=BLeru8jA3uU",
+    "percentToQualify": 58,
+    "password": "Free Copy",
+    "records": [
+        {
+            "user": "falsetrinter",
+            "link": "",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        }
+    ]
+}
