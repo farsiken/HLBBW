@@ -5,7 +5,15 @@
     "creators": ["Zobros"],
     "verifier": "Micail33",
     "verification": "https://www.youtube.com/watch?v=dOdPoU1ncOc",
-    "percentToQualify": 63,
+    "percentToQualify": 61,
     "password": "Free Copy",
-    "records": []
+    "records": [
+        {
+            "user": "falsetrinter",
+            "link": "",
+            "percent": 100,
+            "hz": 60,
+            "mobile": false
+        }
+    ]
 }
